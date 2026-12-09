@@ -285,6 +285,13 @@
    "title": "Want 39g of protein in 20 minutes? Try this dinner #shorts",
    "caption_note": "gemini ok",
    "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
+  },
+  {
+   "id": "V1",
+   "track": "pixabay-feelgood-0a4bbecac9.mp3",
+   "title": "Make this 37g protein tofu breakfast burrito in 15 mins #shorts",
+   "caption_note": "gemini ok",
+   "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   }
  ]
 }
