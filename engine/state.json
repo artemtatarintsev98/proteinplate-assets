@@ -299,6 +299,13 @@
    "title": "Want 42g of protein in 25 minutes? Make this Chicken Fajita Bowl #shorts",
    "caption_note": "gemini ok",
    "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
+  },
+  {
+   "id": "V2",
+   "track": "pixabay-vlog-75482ae74c.mp3",
+   "title": "Vanilla Protein Overnight Oats (Vegan) \u2014 29g protein #shorts",
+   "caption_note": "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+   "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   }
  ]
 }
