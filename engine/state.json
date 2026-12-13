@@ -313,6 +313,13 @@
    "title": "Ready in 20 mins: Crispy Cod Tacos with 44g protein! #shorts",
    "caption_note": "gemini ok",
    "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
+  },
+  {
+   "id": "V3",
+   "track": "pixabay-feelgood-48906d7fa0.mp3",
+   "title": "Busy mornings? Try this 15-min Silken Tofu Veggie Omelette with 21g protein! #shorts",
+   "caption_note": "gemini ok",
+   "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   }
  ]
 }
