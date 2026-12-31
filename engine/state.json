@@ -446,6 +446,13 @@
    "title": "Need 41g of protein in 15 minutes? Try this Seitan Stir-Fry #shorts",
    "caption_note": "gemini ok",
    "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
+  },
+  {
+   "id": "S1",
+   "track": "pixabay-ukulele-4745e3d274.mp3",
+   "title": "Need a fast protein snack? Try this 2-min Greek Yogurt Berry Cup with 18g protein! #shorts",
+   "caption_note": "gemini ok",
+   "youtube_error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   }
  ]
 }
